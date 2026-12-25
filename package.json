@@ -5,7 +5,7 @@
   "main": "library.js",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mudkipme/nodebb-plugin-checkin.git"
+    "url": "git+https://github.com/52poke/nodebb-plugin-checkin.git"
   },
   "keywords": [
     "nodebb"
@@ -13,13 +13,19 @@
   "author": "Mudkip",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/mudkipme/nodebb-plugin-checkin/issues"
+    "url": "https://github.com/52poke/nodebb-plugin-checkin/issues"
   },
-  "homepage": "https://github.com/mudkipme/nodebb-plugin-checkin#readme",
+  "homepage": "https://github.com/52poke/nodebb-plugin-checkin#readme",
   "nbbpm": {
     "compatibility": "^4.17.3"
   },
   "engines": {
     "node": ">=22.12"
-  }
+  },
+  "files": [
+    "languages",
+    "library.js",
+    "plugin.json",
+    "templates"
+  ]
 }
