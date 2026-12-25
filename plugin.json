@@ -1,24 +1,24 @@
 {
-  "library": "library.js",
+  "id": "nodebb-plugin-checkin",
   "hooks": [
     {
-      "hook": "filter:navigation.available",
-      "method": "getNavigation"
+      "hook": "static:app.load",
+      "method": "init"
     },
     {
-      "hook": "static:app.load",
-      "method": "load"
+      "hook": "filter:navigation.available",
+      "method": "navigation"
     },
     {
       "hook": "filter:post.create",
-      "method": "postCreate"
+      "method": "reward"
     },
     {
       "hook": "filter:user.whitelistFields",
-      "method": "appendUserFieldsWhitelist"
+      "method": "fields"
     }
   ],
-  "languages": "public/language",
-  "defaultLang": "en-US",
-  "templates": "./public/templates"
+  "templates": "templates",
+  "languages": "languages",
+  "defaultLang": "en-GB"
 }

@@ -1,6 +1,6 @@
 {
   "name": "nodebb-plugin-checkin",
-  "version": "0.2.0",
+  "version": "1.0.0",
   "description": "A NodeBB plugin to allow user checking-in daily to get reputation reward.",
   "main": "library.js",
   "repository": {
@@ -17,9 +17,9 @@
   },
   "homepage": "https://github.com/mudkipme/nodebb-plugin-checkin#readme",
   "nbbpm": {
-    "compatibility": "^1.7.0"
+    "compatibility": "^4.17.3"
   },
   "engines": {
-    "node": ">=8"
+    "node": ">=22.12"
   }
 }

@@ -9,7 +9,7 @@ A [NodeBB](https://github.com/NodeBB/NodeBB) plugin to allow user checking-in da
 
 [![NPM](https://nodei.co/npm/nodebb-plugin-checkin.png?downloads=true)](https://nodei.co/npm/nodebb-plugin-checkin/)
 
-This plugin requires NodeBB 1.7.0 or higher and node.js 8 or higher.
+This plugin requires NodeBB 4.17.3 or later in the 4.x series and Node.js 22.12 or later.
 
 After enable this plugin, please drag it to navigation.
 
